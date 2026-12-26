@@ -1,0 +1,53 @@
+{
+  "title": "The Boy Who Knocked on Death's Door",
+  "format": "vertical",
+  "say_as": {"Nachiketa": "Nah-chi-kay-tah", "Yama": "Yah-ma"},
+  "cast": {
+    "boy": {"puppet": "boy", "name": "Nachiketa"},
+    "father": {"puppet": "sage", "name": "Father"},
+    "yama": {"puppet": "yama", "name": "Yama"}
+  },
+  "scenes": [
+    {
+      "mood": "night", "music": "tense",
+      "props": [{"kind": "door", "x": 76}, {"kind": "moon", "x": 22}, {"kind": "tree", "x": 2, "size": 0.9}],
+      "cast": [{"who": "boy", "x": 20, "face": "right"}],
+      "shots": [
+        {"say": "narrator: This boy is knocking on Death's own front door.", "camera": "wide", "do": [{"who": "boy", "walk": "door"}, {"who": "boy", "at": 2.0, "arms": "strike"}]},
+        {"say": "boy: Is anybody home?", "camera": "close boy"}
+      ]
+    },
+    {
+      "mood": "day", "music": "walk",
+      "props": [{"kind": "fire", "x": 50, "size": 0.7}, {"kind": "hut", "x": 88, "size": 0.9}],
+      "cast": [{"who": "father", "x": 78, "face": "boy"}, {"who": "boy", "x": 22}],
+      "shots": [
+        {"say": "narrator: That morning, he had asked his father one question too many.", "camera": "wide", "card": ["The Boy Who", "Knocked on", "Death's Door"]},
+        {"say": "boy: Father, who will you give me to?", "camera": "medium boy", "do": [{"who": "boy", "arms": "reach"}]},
+        {"say": "father: I give you to Death!", "camera": "close father", "music": "none", "do": [{"who": "father", "arms": "point"}], "fx": ["lightning"]}
+      ]
+    },
+    {
+      "mood": "night", "music": "sad",
+      "props": [{"kind": "door", "x": 86}, {"kind": "moon", "x": 22}],
+      "cast": [{"who": "boy", "x": 62, "face": "right", "pose": "lotus", "arms": "pray"}],
+      "shots": [
+        {"say": "narrator: So he went. And for three nights, he waited without food.", "camera": "medium boy, door"},
+        {"say": "yama: Who sits at my door?", "camera": "wide", "music": "grand", "do": [{"who": "yama", "enter": "left", "x": 14, "speed": 1.3}, {"who": "boy", "at": 1.4, "pose": "stand", "face": "left", "arms": "rest"}]}
+      ]
+    },
+    {
+      "mood": "hell", "music": "calm",
+      "props": [{"kind": "pillar", "x": 4}, {"kind": "pillar", "x": 96}, {"kind": "fire", "x": 50, "size": 0.45}],
+      "cast": [{"who": "yama", "x": 24, "face": "right"}, {"who": "boy", "x": 82, "face": "left"}],
+      "shots": [
+        {"say": "yama: I made a guest wait. Ask me for three wishes.", "camera": "close yama", "do": [{"who": "yama", "arms": "bless"}]},
+        {"say": "narrator: He asked for peace for his father, then for the secret of the sacred fire.", "camera": "wide", "do": [{"who": "boy", "arms": "pray"}, {"who": "yama", "at": 1.5, "nod": true}]},
+        {"say": "boy: Now tell me. What happens after we die?", "camera": "close boy", "music": "none", "do": [{"who": "boy", "arms": "bless"}]},
+        {"say": "yama: Take gold. Take elephants. Do not ask me that!", "camera": "medium yama", "music": "tense", "fx": ["shake"], "do": [{"who": "yama", "arms": "raise"}]},
+        {"say": "boy: Keep your elephants.", "camera": "close boy", "do": [{"who": "boy", "arms": "hips", "shake_head": true}]},
+        {"say": "narrator: And Death smiled, because at last, someone had asked the right question.", "camera": "wide", "music": "grand", "do": [{"who": "yama", "arms": "bless", "nod": true}, {"who": "boy", "at": 0.8, "pose": "kneel", "arms": "pray"}], "fx": [{"fx": "rays", "on": "boy", "at": 1}]}
+      ]
+    }
+  ]
+}

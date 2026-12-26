@@ -1,0 +1,46 @@
+{
+  "title": "Feature tour",
+  "format": "wide",
+  "cast": {
+    "archer": {"puppet": "archer", "name": "Prince"},
+    "demon": {"puppet": "demon", "name": "Demon"},
+    "lady": {"puppet": "ganga", "name": "River Goddess"},
+    "king": {"puppet": "king", "mount": "horse", "size": 0.9},
+    "queen": "queen",
+    "deer": "deer",
+    "elephant": "elephant",
+    "shiva": "shiva"
+  },
+  "scenes": [
+    {
+      "mood": "forest", "music": "walk",
+      "props": [{"kind": "tree", "x": 8}, {"kind": "palm", "x": 92}, {"kind": "mountain", "x": 50, "size": 0.9}, "birds", {"kind": "cloud", "x": 75}],
+      "cast": [{"who": "deer", "x": 72, "face": "left"}],
+      "shots": [
+        {"say": "narrator: The king rode into the forest, and the deer ran.", "do": [{"who": "king", "enter": "left", "x": 32}, {"who": "deer", "at": 1.4, "exit": "right", "speed": 1.6}]},
+        {"say": "king: Come back!", "camera": "medium king", "do": [{"who": "king", "arms": "point"}]}
+      ]
+    },
+    {
+      "mood": "storm", "music": "battle",
+      "props": [{"kind": "temple", "x": 50}, {"kind": "rock", "x": 90}],
+      "cast": [{"who": "archer", "x": 18}, {"who": "demon", "x": 78}],
+      "shots": [
+        {"say": "demon: You are too late, little prince.", "camera": "close demon", "fx": ["lightning", "rain"]},
+        {"camera": "wide", "do": [{"who": "demon", "walk": 48}, {"who": "demon", "at": 2.0, "arms": "strike"}]},
+        {"camera": "wide", "do": [{"who": "archer", "shoot": "demon"}, {"who": "demon", "at": 0.8, "pose": "fall", "hold": null}]}
+      ]
+    },
+    {
+      "mood": "heaven", "music": "grand",
+      "props": ["water", {"kind": "linga", "x": 80}, {"kind": "throne", "x": 20}],
+      "cast": [{"who": "queen", "x": 20, "pose": "sit", "face": "right"}, {"who": "elephant", "x": 50, "size": 0.6}],
+      "shots": [
+        {"camera": "wide", "do": [{"who": "lady", "enter": "rise", "x": 36}]},
+        {"camera": "medium linga", "props": [{"id": "linga", "do": "break"}]},
+        {"say": "shiva: Let time stop.", "camera": "wide", "do": [{"who": "shiva", "enter": "light", "x": 78}], "fx": [{"fx": "rays", "on": "shiva"}, {"fx": "freeze", "at": 2.4, "seconds": 1.5}]},
+        {"camera": "medium queen, lady", "do": [{"who": "queen", "arms": "pray"}, {"who": "lady", "beam": "elephant"}]}
+      ]
+    }
+  ]
+}
